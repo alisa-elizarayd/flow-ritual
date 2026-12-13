@@ -1,0 +1,1 @@
+Publish all files in this folder to an HTTPS static host (e.g. GitHub Pages). Open in Safari and use Share > Add to Home Screen. Offline after first successful load. Timer audio is not guaranteed while the screen is locked. No external assets or accounts required.
